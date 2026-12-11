@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Brand: Clothing Line and Food Mart</title>
+<meta name="claude:search" content="Landing page for a small business that sells its own clothing line and runs a food mart. A split hero leads to a clothing section and a food mart section, then how to order and contact buttons. Indigo and ochre colours inspired by adire cloth and market stalls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#23327a; --ochre:#e9a820; --leaf:#2e7d4f; --nav:#1f5a3c; --bg:#f7f7f4; --card:#fff; --ink:#141a2e; --muted:#555d73; --rule:#dcdde3;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0e1222;--card:#171d36;--ink:#eef0f7;--muted:#aab0c6;--rule:#2a3256;}
+}
+:root[data-theme="dark"]{--bg:#0e1222;--card:#171d36;--ink:#eef0f7;--muted:#aab0c6;--rule:#2a3256;}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Karla,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Syne,"Arial Black",system-ui,sans-serif;margin:0;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--nav);color:#f4f5fa}
+.bar{max-width:1040px;margin:0 auto;padding:0 20px;min-height:60px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 1.15rem Syne,sans-serif;text-decoration:none}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:2px solid var(--ochre);border-radius:999px;background:transparent;color:inherit;font:700 .95rem Karla,sans-serif;cursor:pointer}
+.bars,.bars::before,.bars::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative}
+.bars::before,.bars::after{content:"";position:absolute;left:0}
+.bars::before{top:-6px}.bars::after{top:6px}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}
+.menu-btn[aria-expanded="true"] .bars::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars::after{top:0;transform:rotate(-45deg)}
+.drop{display:none;background:#2a6b49;border-top:1px solid rgba(255,255,255,.15)}
+.drop.open{display:block}
+.drop ul{list-style:none;margin:0 auto;padding:8px 20px 16px;max-width:1040px}
+.drop a{display:flex;align-items:center;min-height:48px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.12)}
+.drop a:hover{color:var(--ochre)}
+
+/* split hero */
+.hero{display:grid}
+@media(min-width:800px){.hero{grid-template-columns:1fr 1fr;min-height:560px}}
+.panel{padding:56px 24px 52px;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;position:relative;overflow:hidden;text-decoration:none}
+.panel h2{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:-.02em}
+.panel p{margin:0;max-width:30ch;font-size:1.1rem}
+.panel .go{font-weight:700;border-bottom:3px solid currentColor;align-self:flex-start;padding-bottom:2px}
+.cloth{background:var(--indigo);color:#f4f5fa;
+  background-image:radial-gradient(circle at 20px 20px,rgba(255,255,255,.16) 0 4px,transparent 5px),radial-gradient(circle at 60px 60px,rgba(255,255,255,.1) 0 8px,transparent 9px);
+  background-size:80px 80px}
+.food{background:var(--ochre);color:#2b1f00;
+  background-image:repeating-linear-gradient(135deg,rgba(43,31,0,.07) 0 14px,transparent 14px 28px)}
+.panel:hover .go{border-bottom-color:transparent}
+.intro{padding:44px 0 8px;text-align:center}
+.intro h1{font-size:clamp(1.7rem,5vw,2.6rem);max-width:20ch;margin:0 auto 10px}
+.intro p{max-width:52ch;margin:0 auto;color:var(--muted)}
+
+section{padding:60px 0}
+h2.sec{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:10px}
+.sub{color:var(--muted);max-width:54ch;margin:0 0 28px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.item .sw{height:96px}
+.item div.t{padding:16px 18px 18px}
+.item h3{font-size:1.2rem;margin-bottom:6px}
+.item p{margin:0;color:var(--muted);font-size:.98rem}
+.c1{background:var(--indigo)}
+.c2{background:#3a4cad}
+.sw{display:flex;align-items:center;justify-content:center;color:#fff}
+.c4,.f1,.f3{color:#2b1f00}
+.ic{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;width:64px;height:64px}
+.panel .big{position:absolute;top:28px;right:20px;width:min(46%,220px);height:auto;opacity:.25;stroke-width:2}
+.c3{background:repeating-linear-gradient(45deg,var(--indigo) 0 12px,#3a4cad 12px 24px)}
+.c4{background:var(--ochre)}
+.f1{background:var(--ochre)}
+.f2{background:var(--leaf)}
+.f3{background:repeating-linear-gradient(90deg,var(--ochre) 0 16px,#c98c0f 16px 32px)}
+.f4{background:#6b4a2b}
+.band{background:var(--card);border-block:1px solid var(--rule)}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:16px}
+@media(min-width:760px){ol.steps{grid-template-columns:repeat(4,1fr)}}
+ol.steps li{counter-increment:s;border-left:4px solid var(--ochre);padding:2px 0 2px 16px}
+ol.steps li::before{content:counter(s);font:800 1.6rem Syne,sans-serif;color:var(--indigo)}
+@media(prefers-color-scheme:dark){ol.steps li::before{color:var(--ochre)}}
+ol.steps h3{font-size:1.1rem;margin:2px 0 4px}
+ol.steps p{margin:0;color:var(--muted);font-size:.98rem}
+.contact{text-align:center}
+.contact .sub{margin-inline:auto}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--indigo)}
+.btn.main{background:var(--indigo);color:#fff}
+.btn.alt{color:var(--indigo)}
+@media(prefers-color-scheme:dark){.btn{border-color:var(--ochre)}.btn.main{background:var(--ochre);color:#2b1f00}.btn.alt{color:var(--ochre)}}
+.note{color:var(--muted);margin-top:16px}
+footer{padding:26px 0 36px;border-top:1px solid var(--rule);color:var(--muted);text-align:center;font-size:.95rem}
+@media(prefers-reduced-motion:no-preference){.panel .go{transition:border-color .15s}}
+@media print{body::before,.nav{display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="bar">
+    <a class="brand" href="#top">Your Brand</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drop"><span class="bars"></span><span>Menu</span></button>
+  </div>
+  <div class="drop" id="drop">
+    <ul>
+      <li><a href="#clothing">Clothing line</a></li>
+      <li><a href="#foodmart">Food mart</a></li>
+      <li><a href="#order">How to order</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="hero">
+    <a class="panel cloth" href="#clothing">
+      <svg class="ic big" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10 L8 18 L14 30 L20 27 V54 H44 V27 L50 30 L56 18 L42 10 C40 15 24 15 22 10Z"/></svg>
+      <h2>Clothing line</h2>
+      <p>Made to fit and made to stand out, for every day and every occasion.</p>
+      <span class="go">Shop clothing</span>
+    </a>
+    <a class="panel food" href="#foodmart">
+      <svg class="ic big" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 26 H54 L48 54 H16 Z M22 26 L28 12 M42 26 L36 12"/></svg>
+      <h2>Food mart</h2>
+      <p>Fresh food and everyday groceries, picked out and packed for you.</p>
+      <span class="go">Shop the mart</span>
+    </a>
+  </div>
+  <div class="wrap intro">
+    <h1>Two stores, one place to order from</h1>
+    <p>Get your outfit and your groceries from the same trusted shop, with delivery or pickup.</p>
+  </div>
+</header>
+
+<section id="clothing">
+  <div class="wrap">
+    <h2 class="sec">Clothing line</h2>
+    <p class="sub">Our own designs, sewn with care. Ask about sizes, colours and custom orders.</p>
+    <div class="grid">
+      <div class="item"><div class="sw c1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10 L8 18 L14 30 L20 27 V54 H44 V27 L50 30 L56 18 L42 10 C40 15 24 15 22 10Z"/></svg></div><div class="t"><h3>Men</h3><p>Shirts, trousers and native wear.</p></div></div>
+      <div class="item"><div class="sw c2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M25 8 L32 18 L39 8 M28 24 H36 M28 24 L16 56 H48 L36 24 M25 8 L28 24 M39 8 L36 24"/></svg></div><div class="t"><h3>Women</h3><p>Dresses, tops and two piece sets.</p></div></div>
+      <div class="item"><div class="sw c3"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 52 L52 12 M50 17 C40 30 56 36 40 46 C30 52 22 44 28 38"/><circle cx="50" cy="14" r="3"/></svg></div><div class="t"><h3>Custom outfits</h3><p>Pick a fabric and we sew it to your size.</p></div></div>
+      <div class="item"><div class="sw c4"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="24" width="36" height="28" rx="4"/><path d="M24 24 V18 a8 8 0 0 1 16 0 V24"/></svg></div><div class="t"><h3>Accessories</h3><p>Caps, bags and finishing touches.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="foodmart" class="band">
+  <div class="wrap">
+    <h2 class="sec">Food mart</h2>
+    <p class="sub">Everything for the kitchen, restocked often so what you get is fresh.</p>
+    <div class="grid">
+      <div class="item"><div class="sw f1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14 H44 L48 24 C54 32 54 52 46 56 H18 C10 52 10 32 16 24 Z M24 14 L32 20 L40 14"/></svg></div><div class="t"><h3>Grains and staples</h3><p>Rice, beans, garri, flour and more.</p></div></div>
+      <div class="item"><div class="sw f2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 22 C20 14 10 26 16 42 C20 54 28 54 32 50 C36 54 44 54 48 42 C54 26 44 14 32 22Z M32 22 C32 14 36 10 42 8"/></svg></div><div class="t"><h3>Fresh produce</h3><p>Vegetables, fruit, tomatoes and peppers.</p></div></div>
+      <div class="item"><div class="sw f3"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M28 8 H36 V16 L40 24 V54 H24 V24 L28 16 Z M24 34 H40"/></svg></div><div class="t"><h3>Drinks and snacks</h3><p>Soft drinks, juice, biscuits and treats.</p></div></div>
+      <div class="item"><div class="sw f4"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 26 H54 L48 54 H16 Z M22 26 L28 12 M42 26 L36 12"/></svg></div><div class="t"><h3>Household</h3><p>Cooking oil, seasoning, soap and cleaning supplies.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2 class="sec">How to order</h2>
+    <p class="sub">It takes a few minutes and you can do it from your phone.</p>
+    <ol class="steps">
+      <li><h3>Choose</h3><p>Pick what you want from the clothing line or the food mart.</p></li>
+      <li><h3>Message us</h3><p>Send your list, sizes and delivery area on WhatsApp.</p></li>
+      <li><h3>Confirm and pay</h3><p>We confirm the total and you pay by transfer or on delivery.</p></li>
+      <li><h3>Receive</h3><p>Get it delivered, or come and pick it up.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact band" id="contact">
+  <div class="wrap">
+    <h2 class="sec">Ready to order?</h2>
+    <p class="sub">Reach out and we will reply as soon as we can.</p>
+    <div class="ctas" id="ctas"></div>
+    <p class="note" id="note">Contact details coming soon.</p>
+  </div>
+</section>
+
+<footer><div class="wrap">Your Brand. Clothing line and food mart.</div></footer>
+
+<script>
+/* Add your number in international format without the plus, for example 2348012345678 */
+var PHONE = "";
+(function(){
+  var c=document.getElementById('ctas'),n=document.getElementById('note');
+  if(PHONE){
+    var a=document.createElement('a');a.className='btn main';a.textContent='Message on WhatsApp';
+    a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent('Hello, I would like to place an order.');c.appendChild(a);
+    var b=document.createElement('a');b.className='btn alt';b.textContent='Call us';b.href='tel:+'+PHONE;c.appendChild(b);
+    n.hidden=true;
+  }
+  var btn=document.getElementById('menuBtn'),d=document.getElementById('drop');
+  function set(o){d.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false')}
+  btn.addEventListener('click',function(){set(!d.classList.contains('open'))});
+  d.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  document.addEventListener('click',function(e){if(!e.target.closest('.nav'))set(false)});
+})();
+</script>
+</body>
+</html>
